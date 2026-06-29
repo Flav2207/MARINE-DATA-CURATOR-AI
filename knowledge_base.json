@@ -1,0 +1,2394 @@
+{
+    "Physeter macrocephalus (Linnaeus, 1758)": {
+        "clean_name": "Physeter macrocephalus (Linnaeus, 1758)",
+        "aphia_id": 137119
+    },
+    "Delphinidae (Gray, 1821)": {
+        "clean_name": "Delphinidae (Gray, 1821)",
+        "aphia_id": 136980
+    },
+    "Feresa attenuata (Gray, 1874)": {
+        "clean_name": "Feresa attenuata (Gray, 1874)",
+        "aphia_id": 137095
+    },
+    "Globicephala macrorhynchus (Gray, 1846)": {
+        "clean_name": "Globicephala macrorhynchus (Gray, 1846)",
+        "aphia_id": 137096
+    },
+    "Stenella attenuata (Gray, 1846)": {
+        "clean_name": "Stenella attenuata (Gray, 1846)",
+        "aphia_id": 137105
+    },
+    "Megaptera novaeangliae (Borowski, 1781)": {
+        "clean_name": "Megaptera novaeangliae (Borowski, 1781)",
+        "aphia_id": 137092
+    },
+    "Stenella frontalis (Cuvier, 1829)": {
+        "clean_name": "Stenella frontalis (Cuvier, 1829)",
+        "aphia_id": 137108
+    },
+    "Tursiops truncatus (Montagu, 1821)": {
+        "clean_name": "Tursiops truncatus (Montagu, 1821)",
+        "aphia_id": 137111
+    },
+    "Steno bredanensis (G. Cuvier in Lesson, 1828)": {
+        "clean_name": "Steno bredanensis (G. Cuvier in Lesson, 1828)",
+        "aphia_id": 137110
+    },
+    "Cetacea (Brisson, 1762)": {
+        "clean_name": "Cetacea (Brisson, 1762)",
+        "aphia_id": 2688
+    },
+    "Ziphiidae (Gray, 1850)": {
+        "clean_name": "Ziphiidae (Gray, 1850)",
+        "aphia_id": 136986
+    },
+    "Stenella longirostris (Gray, 1828)": {
+        "clean_name": "Stenella longirostris (Gray, 1828)",
+        "aphia_id": 137109
+    },
+    "Ziphius cavirostris (G. Cuvier, 1823)": {
+        "clean_name": "Ziphius cavirostris (G. Cuvier, 1823)",
+        "aphia_id": 137127
+    },
+    "Kogia sima (Owen, 1866)": {
+        "clean_name": "Kogia sima (Owen, 1866)",
+        "aphia_id": 159025
+    },
+    "Mesoplodon europeaus (Gervais, 1855)": {
+        "clean_name": "Mesoplodon europaeus",
+        "aphia_id": 137123
+    },
+    "Pseudorca crassidens (Owen, 1846)": {
+        "clean_name": "Pseudorca crassidens (Owen, 1846)",
+        "aphia_id": 137104
+    },
+    "Stenella clymene (Gray, 1850)": {
+        "clean_name": "Stenella clymene (Gray, 1850)",
+        "aphia_id": 137106
+    },
+    "Peponocephala electra (Gray, 1846)": {
+        "clean_name": "Peponocephala electra (Gray, 1846)",
+        "aphia_id": 137103
+    },
+    "Lagenodelphis hosei (Fraser, 1956)": {
+        "clean_name": "Lagenodelphis hosei (Fraser, 1956)",
+        "aphia_id": 137099
+    },
+    "Balaenoptera edeni (Anderson, 1878)": {
+        "clean_name": "Balaenoptera edeni (Anderson, 1878)",
+        "aphia_id": 137089
+    },
+    "Balaenoptera physalus (Linnaeus, 1758)": {
+        "clean_name": "Balaenoptera physalus (Linnaeus, 1758)",
+        "aphia_id": 137091
+    },
+    "Balaenoptera acutorostrata (Lac\u00c3\u00a9p\u00c3\u00a8de, 1804)": {
+        "clean_name": "Balaenoptera acutorostrata (Lac\u00c3\u00a9p\u00c3\u00a8de, 1804)",
+        "aphia_id": 137087
+    },
+    "Orcinus orca (Linnaeus, 1758)": {
+        "clean_name": "Orcinus orca (Linnaeus, 1758)",
+        "aphia_id": 137102
+    },
+    "Balaenopteridae (Gray, 1864)": {
+        "clean_name": "Balaenopteridae (Gray, 1864)",
+        "aphia_id": 136979
+    },
+    "Stenalla coeruleoalba (Meyen, 1833)": {
+        "clean_name": "Stenella coeruleoalba",
+        "aphia_id": 137107
+    },
+    "Kogiidae (Gill, 1871)": {
+        "clean_name": "Kogiidae (Gill, 1871)",
+        "aphia_id": 136982
+    },
+    "Cordylophora caspia": {
+        "clean_name": "Cordylophora caspia",
+        "aphia_id": 117428
+    },
+    "Amphibalanus improvisus": {
+        "clean_name": "Amphibalanus improvisus",
+        "aphia_id": 421139
+    },
+    "Aphanothece": {
+        "clean_name": "Aphanothece",
+        "aphia_id": 146715
+    },
+    "Aphanothece paralleliformis": {
+        "clean_name": "Aphanothece paralleliformis",
+        "aphia_id": 624961
+    },
+    "Merismopedia punctata": {
+        "clean_name": "Merismopedia tranquilla",
+        "aphia_id": 146577
+    },
+    "Microcystis aeruginosa": {
+        "clean_name": "Microcystis aeruginosa",
+        "aphia_id": 146558
+    },
+    "Microcystis flos-aquae": {
+        "clean_name": "Microcystis flos-aquae",
+        "aphia_id": 146560
+    },
+    "Pannus": {
+        "clean_name": "Pannus",
+        "aphia_id": 177426
+    },
+    "Cryptomonas ovata": {
+        "clean_name": "Cryptomonas ovata",
+        "aphia_id": 155554
+    },
+    "Komma caudata": {
+        "clean_name": "Komma caudata",
+        "aphia_id": 451665
+    },
+    "Ceratium hirundinella": {
+        "clean_name": "Ceratium hirundinella",
+        "aphia_id": 156511
+    },
+    "Gymnodiniales": {
+        "clean_name": "Gymnodiniales",
+        "aphia_id": 109392
+    },
+    "Heterocapsa rotundata": {
+        "clean_name": "Heterocapsa rotundata",
+        "aphia_id": 110152
+    },
+    "Heterocapsa triquetra": {
+        "clean_name": "Kryptoperidinium triquetrum",
+        "aphia_id": 110153
+    },
+    "Actinocyclus normanii f. Subsalsus": {
+        "clean_name": "Actinocyclus normanii f. Subsalsus",
+        "aphia_id": 148945
+    },
+    "Asterionella formosa": {
+        "clean_name": "Asterionella formosa",
+        "aphia_id": 148954
+    },
+    "Fragilaria capucina v. capucina": {
+        "clean_name": "Fragilaria capucina var. capucina",
+        "aphia_id": 172385
+    },
+    "Fragilaria heidenii": {
+        "clean_name": "Staurosira inflata",
+        "aphia_id": 172397
+    },
+    "Synedra acus v. acus": {
+        "clean_name": "Synedra acus var. acus",
+        "aphia_id": 176209
+    },
+    "Skeletonema marinoi": {
+        "clean_name": "Skeletonema marinoi",
+        "aphia_id": 376667
+    },
+    "Skeletonema subsalsum": {
+        "clean_name": "Skeletonema subsalsum",
+        "aphia_id": 149075
+    },
+    "Dictyosphaerium subsolitarium": {
+        "clean_name": "Dictyosphaerium subsolitarium",
+        "aphia_id": 576240
+    },
+    "Oocystis naegelii": {
+        "clean_name": "Oocystis naegelii",
+        "aphia_id": 608602
+    },
+    "Oocystis submarina": {
+        "clean_name": "Oocystis submarina",
+        "aphia_id": 248145
+    },
+    "Planctonema lauterbornii": {
+        "clean_name": "Planctonema lauterbornii",
+        "aphia_id": 162716
+    },
+    "Stichococcus": {
+        "clean_name": "Stichococcus",
+        "aphia_id": 144193
+    },
+    "Cosmarium": {
+        "clean_name": "Cosmarium",
+        "aphia_id": 478557
+    },
+    "Staurastrum": {
+        "clean_name": "Staurastrum",
+        "aphia_id": 162728
+    },
+    "Pyramimonas": {
+        "clean_name": "Pyramimonas",
+        "aphia_id": 134529
+    },
+    "Anabaenopsis": {
+        "clean_name": "Anabaenopsis",
+        "aphia_id": 146590
+    },
+    "Merismopedia warmingiana": {
+        "clean_name": "Merismopedia warmingiana",
+        "aphia_id": 146546
+    },
+    "Phormidium": {
+        "clean_name": "Phormidium",
+        "aphia_id": 146690
+    },
+    "Planktolyngbya": {
+        "clean_name": "Planktolyngbya",
+        "aphia_id": 146677
+    },
+    "Cryptomonadales": {
+        "clean_name": "Cryptomonadales",
+        "aphia_id": 17640
+    },
+    "Actinocyclus normanii f. normanii": {
+        "clean_name": "Coscinodiscus normanii",
+        "aphia_id": 162766
+    },
+    "Fragilaria istvanffyi": {
+        "clean_name": "Fragilaria istvanffyi",
+        "aphia_id": 172402
+    },
+    "Nitzschia acicularis v. acicularis": {
+        "clean_name": "Nitzschia acicularis var. acicularis",
+        "aphia_id": 175373
+    },
+    "Thalassiosira": {
+        "clean_name": "Thalassiosira",
+        "aphia_id": 148912
+    },
+    "Eutreptiella": {
+        "clean_name": "Eutreptiella",
+        "aphia_id": 17657
+    },
+    "Keratella cochlearis": {
+        "clean_name": "Keratella cochlearis",
+        "aphia_id": 134990
+    },
+    "Keratella quadrata": {
+        "clean_name": "Keratella quadrata",
+        "aphia_id": 134992
+    },
+    "Pompholyx sulcata": {
+        "clean_name": "Pompholyx sulcata",
+        "aphia_id": 134973
+    },
+    "Brachionus angularis": {
+        "clean_name": "Brachionus angularis",
+        "aphia_id": 134979
+    },
+    "Asplanchna": {
+        "clean_name": "Asplanchna",
+        "aphia_id": 134935
+    },
+    "Notholca acuminata": {
+        "clean_name": "Notholca acuminata",
+        "aphia_id": 134996
+    },
+    "Polyarthra": {
+        "clean_name": "Canuelloida",
+        "aphia_id": 1565039
+    },
+    "Synchaeta": {
+        "clean_name": "Synchaeta",
+        "aphia_id": 134958
+    },
+    "Eurytemora hirundoides": {
+        "clean_name": "Eurytemora affinis affinis",
+        "aphia_id": 149731
+    },
+    "Cyclops": {
+        "clean_name": "Tritia",
+        "aphia_id": 560397
+    },
+    "Chydorus sphaericus": {
+        "clean_name": "Chydorus sphaericus",
+        "aphia_id": 148406
+    },
+    "Daphnia longispina": {
+        "clean_name": "Daphnia longispina",
+        "aphia_id": 148373
+    },
+    "Diaphanosoma brachyurum": {
+        "clean_name": "Diaphanosoma brachyurum",
+        "aphia_id": 234063
+    },
+    "Kelichotia longispina": {
+        "clean_name": "Kellicottia longispina",
+        "aphia_id": 134989
+    },
+    "Filinia": {
+        "clean_name": "Filinia",
+        "aphia_id": 134931
+    },
+    "Euchlanis": {
+        "clean_name": "Euchlanis",
+        "aphia_id": 134939
+    },
+    "Trichocerca capucina": {
+        "clean_name": "Trichocerca capucina",
+        "aphia_id": 135068
+    },
+    "Marenzelleria": {
+        "clean_name": "Marenzelleria",
+        "aphia_id": 129615
+    },
+    "Diastylis rathkei": {
+        "clean_name": "Diastylis rathkei",
+        "aphia_id": 110487
+    },
+    "Chelicorophium curvispinum": {
+        "clean_name": "Chelicorophium curvispinum",
+        "aphia_id": 148582
+    },
+    "Gammarus tigrinus": {
+        "clean_name": "Gammarus tigrinus",
+        "aphia_id": 102296
+    },
+    "Chironomidae gen.": {
+        "clean_name": "Chironomidae gen.",
+        "aphia_id": 118100
+    },
+    "Vibrio cholera": {
+        "clean_name": "Vibrio cholerae",
+        "aphia_id": 395085
+    },
+    "Aphanocapsa holsatica": {
+        "clean_name": "Aphanocapsa holsatica",
+        "aphia_id": 146647
+    },
+    "Oblea rotunda cpx.": {
+        "clean_name": "Oblea rotunda cpx.",
+        "aphia_id": 110155
+    },
+    "Scrippsiella hangoei": {
+        "clean_name": "Apocalathium malmogiense",
+        "aphia_id": 233093
+    },
+    "Dinobryon sertularia": {
+        "clean_name": "Dinobryon sertularia",
+        "aphia_id": 157252
+    },
+    "Amphora": {
+        "clean_name": "Amphora",
+        "aphia_id": 149200
+    },
+    "Chlorococcales": {
+        "clean_name": "Chlamydomonadales",
+        "aphia_id": 17111
+    },
+    "Cylindrotheca closterium": {
+        "clean_name": "Cylindrotheca closterium",
+        "aphia_id": 149004
+    },
+    "Chlamydomonas": {
+        "clean_name": "Chlamydomonas",
+        "aphia_id": 178583
+    },
+    "Chydoridae": {
+        "clean_name": "Chydoridae",
+        "aphia_id": 148356
+    },
+    "Oligochaeta": {
+        "clean_name": "Oligochaeta",
+        "aphia_id": 2036
+    },
+    "Gammarus duebeni": {
+        "clean_name": "Gammarus duebeni",
+        "aphia_id": 102276
+    },
+    "Chironomidae": {
+        "clean_name": "Chironomidae",
+        "aphia_id": 118100
+    },
+    "Dreissena polymorpha": {
+        "clean_name": "Dreissena polymorpha",
+        "aphia_id": 181566
+    },
+    "Merismopedia glauca": {
+        "clean_name": "Merismopedia glauca",
+        "aphia_id": 146578
+    },
+    "Merismopedia tenuissima": {
+        "clean_name": "Merismopedia tenuissima",
+        "aphia_id": 146576
+    },
+    "Euglena viridis": {
+        "clean_name": "Euglena viridis",
+        "aphia_id": 163246
+    },
+    "Tribonema": {
+        "clean_name": "Tribonema",
+        "aphia_id": 144302
+    },
+    "Corophium multisetosum": {
+        "clean_name": "Corophium multisetosum",
+        "aphia_id": 102096
+    },
+    "Potamopyrgus antipodarum": {
+        "clean_name": "Potamopyrgus antipodarum",
+        "aphia_id": 147123
+    },
+    "Rhithropanopeus harrisii": {
+        "clean_name": "Rhithropanopeus harrisii",
+        "aphia_id": 107414
+    },
+    "Perca fluviatilis": {
+        "clean_name": "Perca fluviatilis",
+        "aphia_id": 151353
+    },
+    "Idotea balthica": {
+        "clean_name": "Idotea balthica",
+        "aphia_id": 119039
+    },
+    "Gammarus zaddachi": {
+        "clean_name": "Gammarus zaddachi",
+        "aphia_id": 102299
+    },
+    "Leptocheirus": {
+        "clean_name": "Leptocheirus",
+        "aphia_id": 101470
+    },
+    "Nototropis": {
+        "clean_name": "Nototropis",
+        "aphia_id": 101501
+    },
+    "Tanais dulongii": {
+        "clean_name": "Tanais dulongii",
+        "aphia_id": 136546
+    },
+    "Einhornia crustulenta": {
+        "clean_name": "Einhornia crustulenta",
+        "aphia_id": 467577
+    },
+    "Ulva": {
+        "clean_name": "Ulva",
+        "aphia_id": 144296
+    },
+    "Mytilus edulis": {
+        "clean_name": "Mytilus edulis",
+        "aphia_id": 140480
+    },
+    "Praunus": {
+        "clean_name": "Praunus",
+        "aphia_id": 119898
+    },
+    "Palaemon adspersus": {
+        "clean_name": "Palaemon adspersus",
+        "aphia_id": 107613
+    },
+    "Pomatoschistus": {
+        "clean_name": "Pomatoschistus",
+        "aphia_id": 125999
+    },
+    "Gammarus locusta": {
+        "clean_name": "Gammarus locusta",
+        "aphia_id": 102281
+    },
+    "Melita palmata": {
+        "clean_name": "Melita palmata",
+        "aphia_id": 102843
+    },
+    "Microdeutopus": {
+        "clean_name": "Microdeutopus",
+        "aphia_id": 101471
+    },
+    "Lekanesphaera rugicauda": {
+        "clean_name": "Lekanesphaera rugicauda",
+        "aphia_id": 118958
+    },
+    "Hediste diversicolor": {
+        "clean_name": "Hediste diversicolor",
+        "aphia_id": 152302
+    },
+    "Fabriciola baltica": {
+        "clean_name": "Fabriciola baltica",
+        "aphia_id": 130915
+    },
+    "Amphipoda": {
+        "clean_name": "Amphipoda",
+        "aphia_id": 1135
+    },
+    "Copepoda": {
+        "clean_name": "Copepoda",
+        "aphia_id": 1080
+    },
+    "Polychaeta": {
+        "clean_name": "Polychaeta",
+        "aphia_id": 883
+    },
+    "Gasterosteus aculeatus": {
+        "clean_name": "Gasterosteus aculeatus",
+        "aphia_id": 126505
+    },
+    "Palaemon elegans": {
+        "clean_name": "Palaemon elegans",
+        "aphia_id": 107614
+    },
+    "Ceramium": {
+        "clean_name": "Ceramium",
+        "aphia_id": 143834
+    },
+    "Gammarus": {
+        "clean_name": "Gammarus",
+        "aphia_id": 101537
+    },
+    "Cyanobacteria": {
+        "clean_name": "Cyanobacteria",
+        "aphia_id": 146537
+    },
+    "Palaemon": {
+        "clean_name": "Palaemon",
+        "aphia_id": 107032
+    },
+    "Idotea": {
+        "clean_name": "Idotea",
+        "aphia_id": 118454
+    },
+    "Bryozoa": {
+        "clean_name": "Bryozoa",
+        "aphia_id": 146142
+    },
+    "Gammarus oceanicus": {
+        "clean_name": "Gammarus oceanicus",
+        "aphia_id": 102285
+    },
+    "Gammarus salinus": {
+        "clean_name": "Gammarus salinus",
+        "aphia_id": 102292
+    },
+    "Nematoda": {
+        "clean_name": "Nematoda",
+        "aphia_id": 799
+    },
+    "Anguilla anguilla": {
+        "clean_name": "Anguilla anguilla",
+        "aphia_id": 126281
+    },
+    "Gobiidae": {
+        "clean_name": "Gobiidae",
+        "aphia_id": 125537
+    },
+    "Capitella capitata": {
+        "clean_name": "Capitella capitata",
+        "aphia_id": 129876
+    },
+    "Crangon crangon": {
+        "clean_name": "Crangon crangon",
+        "aphia_id": 107552
+    },
+    "Mya arenaria": {
+        "clean_name": "Mya arenaria",
+        "aphia_id": 140430
+    },
+    "Peringia": {
+        "clean_name": "Peringia",
+        "aphia_id": 151626
+    },
+    "Idotea chelipes": {
+        "clean_name": "Idotea chelipes",
+        "aphia_id": 119042
+    },
+    "Jaera albifrons": {
+        "clean_name": "Jaera (Jaera) albifrons",
+        "aphia_id": 118715
+    },
+    "Corophium volutator": {
+        "clean_name": "Corophium volutator",
+        "aphia_id": 102101
+    },
+    "Corophium": {
+        "clean_name": "Corophium",
+        "aphia_id": 101489
+    },
+    "Gobius niger": {
+        "clean_name": "Gobius niger",
+        "aphia_id": 126892
+    },
+    "Acari": {
+        "clean_name": "Acari",
+        "aphia_id": 292684
+    },
+    "Melita pellucida": {
+        "clean_name": "Allomelita pellucida",
+        "aphia_id": 102844
+    },
+    "Abra alba": {
+        "clean_name": "Abra alba",
+        "aphia_id": 141433
+    },
+    "Abra prismatica": {
+        "clean_name": "Abra prismatica",
+        "aphia_id": 141436
+    },
+    "Anthozoa": {
+        "clean_name": "Anthozoa",
+        "aphia_id": 1292
+    },
+    "Aphelochaeta marioni": {
+        "clean_name": "Aphelochaeta marioni",
+        "aphia_id": 129938
+    },
+    "Aphelochaeta": {
+        "clean_name": "Aphelochaeta",
+        "aphia_id": 129240
+    },
+    "Balanus crenatus": {
+        "clean_name": "Balanus crenatus",
+        "aphia_id": 106215
+    },
+    "Baltidrilus costatus": {
+        "clean_name": "Baltidrilus costatus",
+        "aphia_id": 743898
+    },
+    "Carcinus maenas": {
+        "clean_name": "Carcinus maenas",
+        "aphia_id": 107381
+    },
+    "Cerastoderma edule": {
+        "clean_name": "Cerastoderma edule",
+        "aphia_id": 138998
+    },
+    "Chlorophyta": {
+        "clean_name": "Chlorophyta",
+        "aphia_id": 801
+    },
+    "Ciona intestinalis": {
+        "clean_name": "Ciona intestinalis",
+        "aphia_id": 103732
+    },
+    "Corbula gibba": {
+        "clean_name": "Varicorbula gibba",
+        "aphia_id": 139410
+    },
+    "Electra pilosa": {
+        "clean_name": "Electra pilosa",
+        "aphia_id": 1789435
+    },
+    "Ericthonius rubricornis": {
+        "clean_name": "Ericthonius rubricornis",
+        "aphia_id": 102409
+    },
+    "Phaeophyceae": {
+        "clean_name": "Phaeophyceae",
+        "aphia_id": 830
+    },
+    "Harmothoe imbricata": {
+        "clean_name": "Harmothoe imbricata",
+        "aphia_id": 130769
+    },
+    "Heteromastus filiformis": {
+        "clean_name": "Heteromastus filiformis",
+        "aphia_id": 129884
+    },
+    "Liocarcinus navigator": {
+        "clean_name": "Polybius navigator",
+        "aphia_id": 107392
+    },
+    "Macoma balthica": {
+        "clean_name": "Macoma balthica",
+        "aphia_id": 141579
+    },
+    "Marenzelleria viridis": {
+        "clean_name": "Marenzelleria viridis",
+        "aphia_id": 131135
+    },
+    "Microdeutopus gryllotalpa/propinquus": {
+        "clean_name": "Microdeutopus gryllotalpa/propinquus",
+        "aphia_id": 101471
+    },
+    "Modiolus modiolus": {
+        "clean_name": "Modiolus modiolus",
+        "aphia_id": 140467
+    },
+    "Molgula manhattensis": {
+        "clean_name": "Molgula manhattensis",
+        "aphia_id": 103788
+    },
+    "Myoxocephalus scorpius": {
+        "clean_name": "Myoxocephalus scorpius",
+        "aphia_id": 127203
+    },
+    "Neanthes succinea": {
+        "clean_name": "Alitta succinea",
+        "aphia_id": 130391
+    },
+    "Neoamphitrite figulus": {
+        "clean_name": "Neoamphitrite figulus",
+        "aphia_id": 131504
+    },
+    "Neogobius melanostomus": {
+        "clean_name": "Neogobius melanostomus",
+        "aphia_id": 126916
+    },
+    "Nephtys hombergii": {
+        "clean_name": "Nephtys hombergii",
+        "aphia_id": 130359
+    },
+    "Nephtys incisa": {
+        "clean_name": "Nephtys incisa",
+        "aphia_id": 130362
+    },
+    "Nereis": {
+        "clean_name": "Nereis",
+        "aphia_id": 129379
+    },
+    "Parvicardium scabrum": {
+        "clean_name": "Parvicardium scabrum",
+        "aphia_id": 139012
+    },
+    "Pectinaria koreni": {
+        "clean_name": "Lagis koreni",
+        "aphia_id": 234099
+    },
+    "Peringia ulvae": {
+        "clean_name": "Peringia ulvae",
+        "aphia_id": 151628
+    },
+    "Phaxas pellucidus": {
+        "clean_name": "Phaxas pellucidus",
+        "aphia_id": 140737
+    },
+    "Phoronis muelleri": {
+        "clean_name": "Phoronis muelleri",
+        "aphia_id": 128549
+    },
+    "Polydora caulleryi": {
+        "clean_name": "Dipolydora caulleryi",
+        "aphia_id": 178212
+    },
+    "Polydora ciliata": {
+        "clean_name": "Polydora ciliata",
+        "aphia_id": 131141
+    },
+    "Polydora cornuta": {
+        "clean_name": "Polydora cornuta",
+        "aphia_id": 131143
+    },
+    "Polydora": {
+        "clean_name": "Polydora",
+        "aphia_id": 129619
+    },
+    "Polysiphonia": {
+        "clean_name": "Polysiphonia",
+        "aphia_id": 143853
+    },
+    "Rissoa membranacea": {
+        "clean_name": "Rissoa membranacea",
+        "aphia_id": 141359
+    },
+    "Spio filicornis": {
+        "clean_name": "Spio filicornis",
+        "aphia_id": 131183
+    },
+    "Spisula subtruncata": {
+        "clean_name": "Spisula subtruncata",
+        "aphia_id": 140302
+    },
+    "Streblospio benedicti": {
+        "clean_name": "Streblospio benedicti",
+        "aphia_id": 131191
+    },
+    "Terebellides stroemi": {
+        "clean_name": "Terebellides stroemii",
+        "aphia_id": 183466
+    },
+    "Tubificoides pseudogaster": {
+        "clean_name": "Tubificoides pseudogaster",
+        "aphia_id": 137582
+    },
+    "Tubificoides benedii": {
+        "clean_name": "Tubificoides benedii",
+        "aphia_id": 137571
+    },
+    "Enteromorpha ahlneriana": {
+        "clean_name": "Ulva linza",
+        "aphia_id": 157118
+    },
+    "Rissoa": {
+        "clean_name": "Rissoa",
+        "aphia_id": 138456
+    },
+    "Parasinelobus chevreuxi": {
+        "clean_name": "Parasinelobus chevreuxi",
+        "aphia_id": 136535
+    },
+    "Fucus vesiculosus": {
+        "clean_name": "Fucus vesiculosus",
+        "aphia_id": 145548
+    },
+    "Hildenbrandia rubra": {
+        "clean_name": "Hildenbrandia rubra",
+        "aphia_id": 145712
+    },
+    "Microdeutopus anomalus": {
+        "clean_name": "Microdeutopus anomalus",
+        "aphia_id": 102043
+    },
+    "Cladophora": {
+        "clean_name": "Cladophora",
+        "aphia_id": 143996
+    },
+    "Lekanesphaera": {
+        "clean_name": "Lekanesphaera",
+        "aphia_id": 118431
+    },
+    "Gonothyraea loveni": {
+        "clean_name": "Gonothyraea loveni",
+        "aphia_id": 117377
+    },
+    "Mnemiopsis leidyi": {
+        "clean_name": "Mnemiopsis leidyi",
+        "aphia_id": 106401
+    },
+    "Microdeutopus gryllotalpa": {
+        "clean_name": "Microdeutopus gryllotalpa",
+        "aphia_id": 102048
+    },
+    "Conopeum seurati": {
+        "clean_name": "Conopeum seurati",
+        "aphia_id": 111352
+    },
+    "Tanaidae": {
+        "clean_name": "Tanaididae",
+        "aphia_id": 136164
+    },
+    "Cladophera glomerata": {
+        "clean_name": "Cladophora glomerata",
+        "aphia_id": 145048
+    },
+    "Littorina littorea": {
+        "clean_name": "Littorina littorea",
+        "aphia_id": 140262
+    },
+    "Cerastoderma": {
+        "clean_name": "Cerastoderma",
+        "aphia_id": 137735
+    },
+    "Ostracoda": {
+        "clean_name": "Ostracoda",
+        "aphia_id": 1078
+    },
+    "Pygospio elegans": {
+        "clean_name": "Pygospio elegans",
+        "aphia_id": 131170
+    },
+    "Cryptosula pallasiana": {
+        "clean_name": "Cryptosula pallasiana",
+        "aphia_id": 111343
+    },
+    "Ceramium tenuicorne": {
+        "clean_name": "Ceramium tenuicorne",
+        "aphia_id": 144569
+    },
+    "Cerastoderma glaucum": {
+        "clean_name": "Cerastoderma glaucum",
+        "aphia_id": 138999
+    },
+    "Asellus aquaticus": {
+        "clean_name": "Asellus (Asellus) aquaticus aquaticus",
+        "aphia_id": 148667
+    },
+    "Chorda filum": {
+        "clean_name": "Chorda filum",
+        "aphia_id": 145722
+    },
+    "Ectocarpus / Pylaiella": {
+        "clean_name": "Ectocarpus / Pylaiella",
+        "aphia_id": 144099
+    },
+    "Ruppia": {
+        "clean_name": "Ruppia",
+        "aphia_id": 234030
+    },
+    "Hydrobiidae": {
+        "clean_name": "Hydrobiidae",
+        "aphia_id": 120
+    },
+    "Limecola balthica": {
+        "clean_name": "Macoma balthica",
+        "aphia_id": 880017
+    },
+    "Piscicola geometra": {
+        "clean_name": "Piscicola geometra",
+        "aphia_id": 116980
+    },
+    "Boccardiella ligerica": {
+        "clean_name": "Boccardiella ligerica",
+        "aphia_id": 131114
+    },
+    "Trichoptera": {
+        "clean_name": "Trichoptera",
+        "aphia_id": 160252
+    },
+    "Clitellata": {
+        "clean_name": "Clitellata",
+        "aphia_id": 14165
+    },
+    "Planaria": {
+        "clean_name": "Planaria",
+        "aphia_id": 147038
+    },
+    "Pomatoschistus minutus": {
+        "clean_name": "Pomatoschistus minutus",
+        "aphia_id": 126928
+    },
+    "Monoporeia affinis": {
+        "clean_name": "Monoporeia affinis",
+        "aphia_id": 103077
+    },
+    "Leptocheirus pilosus": {
+        "clean_name": "Leptocheirus pilosus",
+        "aphia_id": 102040
+    },
+    "Mytulis edulis": {
+        "clean_name": "Mytilus edulis",
+        "aphia_id": 140480
+    },
+    "Praunus flexuosus": {
+        "clean_name": "Praunus flexuosus",
+        "aphia_id": 120177
+    },
+    "Aurelia aurita": {
+        "clean_name": "Aurelia aurita",
+        "aphia_id": 135306
+    },
+    "Aglaothamnion": {
+        "clean_name": "Aglaothamnion",
+        "aphia_id": 143825
+    },
+    "Neomysis integer": {
+        "clean_name": "Neomysis integer",
+        "aphia_id": 120136
+    },
+    "Crepidula fornicata": {
+        "clean_name": "Crepidula fornicata",
+        "aphia_id": 138963
+    },
+    "Calliopiidae": {
+        "clean_name": "Calliopiidae",
+        "aphia_id": 146744
+    },
+    "Hemimysis anomala": {
+        "clean_name": "Hemimysis anomala",
+        "aphia_id": 120025
+    },
+    "Arachnida": {
+        "clean_name": "Arachnida",
+        "aphia_id": 1300
+    },
+    "Heterotanais oerstedi": {
+        "clean_name": "Heterotanais oerstedii",
+        "aphia_id": 136465
+    },
+    "Trichobranchus roseus": {
+        "clean_name": "Trichobranchus roseus",
+        "aphia_id": 131575
+    },
+    "Diplocirrus glaucus": {
+        "clean_name": "Diplocirrus glaucus",
+        "aphia_id": 130100
+    },
+    "Pholoe baltica": {
+        "clean_name": "Pholoe baltica",
+        "aphia_id": 130599
+    },
+    "Scalibregma inflatum": {
+        "clean_name": "Scalibregma inflatum",
+        "aphia_id": 130980
+    },
+    "Spiophanes kroeyeri": {
+        "clean_name": "Spiophanes kroyeri",
+        "aphia_id": 157576
+    },
+    "Notomastus latericus": {
+        "clean_name": "Notomastus latericeus",
+        "aphia_id": 129898
+    },
+    "Praxillella affinis": {
+        "clean_name": "Praxillella affinis",
+        "aphia_id": 130322
+    },
+    "Ampharete": {
+        "clean_name": "Ampharete",
+        "aphia_id": 129155
+    },
+    "Hyala vitrea": {
+        "clean_name": "Hyala vitrea",
+        "aphia_id": 140129
+    },
+    "Mysella bidentata": {
+        "clean_name": "Kurtiella bidentata",
+        "aphia_id": 140380
+    },
+    "Eudorella emarginata": {
+        "clean_name": "Eudorella emarginata",
+        "aphia_id": 110524
+    },
+    "Diastyloides biplicata": {
+        "clean_name": "Diastyloides biplicatus",
+        "aphia_id": 110494
+    },
+    "Ampelisca tenuicornis": {
+        "clean_name": "Ampelisca tenuicornis",
+        "aphia_id": 101930
+    },
+    "Westwoodilla hyalina": {
+        "clean_name": "Westwoodilla caecula",
+        "aphia_id": 547423
+    },
+    "Amphiura chiajei": {
+        "clean_name": "Amphiura chiajei",
+        "aphia_id": 125073
+    },
+    "Amphiura filiformis": {
+        "clean_name": "Amphiura filiformis",
+        "aphia_id": 125080
+    },
+    "Amphiura": {
+        "clean_name": "Amphiura",
+        "aphia_id": 123613
+    },
+    "Prionospio fallax": {
+        "clean_name": "Prionospio fallax",
+        "aphia_id": 131157
+    },
+    "Prionospio cirrifera": {
+        "clean_name": "Prionospio cirrifera",
+        "aphia_id": 131153
+    },
+    "Pectinaria belgica": {
+        "clean_name": "Pectinaria belgica",
+        "aphia_id": 334417
+    },
+    "Ophiodromus flexuosus": {
+        "clean_name": "Oxydromus flexuosus",
+        "aphia_id": 130187
+    },
+    "Chaetozone setosa": {
+        "clean_name": "Chaetozone setosa",
+        "aphia_id": 129955
+    },
+    "Polycirrus plumosus": {
+        "clean_name": "Polycirrus plumosus",
+        "aphia_id": 131534
+    },
+    "Lumbrineris": {
+        "clean_name": "Lumbrineris",
+        "aphia_id": 129337
+    },
+    "Magelona minuta": {
+        "clean_name": "Magelona minuta",
+        "aphia_id": 130270
+    },
+    "Alvania punctura": {
+        "clean_name": "Alvania punctura",
+        "aphia_id": 141230
+    },
+    "Jassa falcata": {
+        "clean_name": "Jassa falcata",
+        "aphia_id": 102431
+    },
+    "Holothuroidea": {
+        "clean_name": "Holothuroidea",
+        "aphia_id": 123083
+    },
+    "Turbellaria": {
+        "clean_name": "Turbellaria",
+        "aphia_id": 794
+    },
+    "Levinsenia gracilis": {
+        "clean_name": "Levinsenia gracilis",
+        "aphia_id": 130578
+    },
+    "Philine aperta": {
+        "clean_name": "Philine aperta",
+        "aphia_id": 140744
+    },
+    "Leucothoe liljeborgi": {
+        "clean_name": "Leucothoe lilljeborgi",
+        "aphia_id": 102462
+    },
+    "Nemertea": {
+        "clean_name": "Nemertea",
+        "aphia_id": 152391
+    },
+    "Ennucula tenuis": {
+        "clean_name": "Ennucula tenuis",
+        "aphia_id": 140584
+    },
+    "Ampharete lindstroemi": {
+        "clean_name": "Ampharete lindstroemi",
+        "aphia_id": 129781
+    },
+    "Polynoidae": {
+        "clean_name": "Polynoidae",
+        "aphia_id": 939
+    },
+    "Scolelepis tridentata": {
+        "clean_name": "Scolelepis tridentata",
+        "aphia_id": 131178
+    },
+    "Abra nitida": {
+        "clean_name": "Abra nitida",
+        "aphia_id": 141435
+    },
+    "Eriopisa elongata": {
+        "clean_name": "Eriopisa elongata",
+        "aphia_id": 102807
+    },
+    "Thysanocardia procera": {
+        "clean_name": "Thysanocardia procera",
+        "aphia_id": 136063
+    },
+    "Orbinia sertulata": {
+        "clean_name": "Orbinia sertulata",
+        "aphia_id": 130523
+    },
+    "Pectinaria auricoma": {
+        "clean_name": "Amphictene auricoma",
+        "aphia_id": 334415
+    },
+    "Glycera alba": {
+        "clean_name": "Glycera alba",
+        "aphia_id": 130116
+    },
+    "Euchone": {
+        "clean_name": "Euchone",
+        "aphia_id": 129528
+    },
+    "Anobothrus gracilis": {
+        "clean_name": "Anobothrus gracilis",
+        "aphia_id": 129789
+    },
+    "Thyasira flexuosa": {
+        "clean_name": "Thyasira flexuosa",
+        "aphia_id": 141662
+    },
+    "Mangelia attenuata": {
+        "clean_name": "Villiersiella attenuata",
+        "aphia_id": 139265
+    },
+    "Thracia convexa": {
+        "clean_name": "Thracia convexa",
+        "aphia_id": 141644
+    },
+    "Golfingia vulgaris": {
+        "clean_name": "Golfingia (Golfingia) vulgaris vulgaris",
+        "aphia_id": 424332
+    },
+    "Melinna albicincta": {
+        "clean_name": "Melinna albicincta",
+        "aphia_id": 129802
+    },
+    "Lipobranchus jeffreysii": {
+        "clean_name": "Lipobranchius jeffreysii",
+        "aphia_id": 333844
+    },
+    "Rhodine gracilor": {
+        "clean_name": "Rhodine gracilior",
+        "aphia_id": 130330
+    },
+    "Lumbrineris gracilis": {
+        "clean_name": "Hilbigneris gracilis",
+        "aphia_id": 130244
+    },
+    "Sphaerodorum flavum": {
+        "clean_name": "Sphaerodorum gracilis",
+        "aphia_id": 152394
+    },
+    "Goniada maculata": {
+        "clean_name": "Goniada maculata",
+        "aphia_id": 130140
+    },
+    "Retusa truncatula": {
+        "clean_name": "Retusa truncatula",
+        "aphia_id": 141138
+    },
+    "Nucula nitidosa": {
+        "clean_name": "Nucula nitidosa",
+        "aphia_id": 140589
+    },
+    "Phaxas pellucida": {
+        "clean_name": "Phaxas pellucidus",
+        "aphia_id": 140737
+    },
+    "Gastropoda": {
+        "clean_name": "Gastropoda",
+        "aphia_id": 101
+    },
+    "Corophium affine": {
+        "clean_name": "Medicorophium affine",
+        "aphia_id": 102085
+    },
+    "Harpinia pectinata": {
+        "clean_name": "Harpinia pectinata",
+        "aphia_id": 102972
+    },
+    "Diastylis bradyi": {
+        "clean_name": "Diastylis bradyi",
+        "aphia_id": 110472
+    },
+    "Thysanocordia procera": {
+        "clean_name": "Thysanocardia procera",
+        "aphia_id": 136063
+    },
+    "Harmothoe": {
+        "clean_name": "Harmothoe",
+        "aphia_id": 129491
+    },
+    "Prionospio": {
+        "clean_name": "Prionospio",
+        "aphia_id": 129620
+    },
+    "Lumbrineris fragilis": {
+        "clean_name": "Scoletoma fragilis",
+        "aphia_id": 152285
+    },
+    "Maldane sarsi": {
+        "clean_name": "Maldane sarsi",
+        "aphia_id": 130305
+    },
+    "Nereida": {
+        "clean_name": "Nereida",
+        "aphia_id": 394039
+    },
+    "Mimachlamys varia": {
+        "clean_name": "Mimachlamys varia",
+        "aphia_id": 236719
+    },
+    "Liocarcinus holsatus": {
+        "clean_name": "Polybius holsatus",
+        "aphia_id": 107388
+    },
+    "Echinocordium cordatum": {
+        "clean_name": "Echinocardium cordatum",
+        "aphia_id": 124392
+    },
+    "Eumida": {
+        "clean_name": "Eumida",
+        "aphia_id": 129446
+    },
+    "Prionospio cf banyulensis": {
+        "clean_name": "Prionospio banyulensis",
+        "aphia_id": 131151
+    },
+    "Nephtys incise": {
+        "clean_name": "Nephtys incisa",
+        "aphia_id": 130362
+    },
+    "Cylichna cylindracea": {
+        "clean_name": "Cylichna cylindracea",
+        "aphia_id": 139476
+    },
+    "Melinna albicncta": {
+        "clean_name": "Melinna albicincta",
+        "aphia_id": 129802
+    },
+    "Echinocardium cordatum": {
+        "clean_name": "Echinocardium cordatum",
+        "aphia_id": 124392
+    },
+    "Labrus bergylta": {
+        "clean_name": "Labrus bergylta",
+        "aphia_id": 126965
+    },
+    "Zoarces viviparus": {
+        "clean_name": "Zoarces viviparus",
+        "aphia_id": 127123
+    },
+    "Symphodus melops": {
+        "clean_name": "Symphodus melops",
+        "aphia_id": 273571
+    },
+    "Nephtys hombergi": {
+        "clean_name": "Nephtys hombergii",
+        "aphia_id": 130359
+    },
+    "Platynereis dumerilii": {
+        "clean_name": "Platynereis dumerilii",
+        "aphia_id": 130417
+    },
+    "Pusillina sarsi": {
+        "clean_name": "Pusillina sarsii",
+        "aphia_id": 416618
+    },
+    "Nephtys kersivalensis": {
+        "clean_name": "Nephtys kersivalensis",
+        "aphia_id": 130363
+    },
+    "Nassarius pygmaeus": {
+        "clean_name": "Tritia varicosa",
+        "aphia_id": 140512
+    },
+    "Ophiura robusta": {
+        "clean_name": "Ophiura robusta",
+        "aphia_id": 124933
+    },
+    "Eteone cf longa": {
+        "clean_name": "Eteone longa",
+        "aphia_id": 130616
+    },
+    "Opelia borealis": {
+        "clean_name": "Ophelia borealis",
+        "aphia_id": 130491
+    },
+    "Scoloplos armiger": {
+        "clean_name": "Scoloplos armiger",
+        "aphia_id": 130537
+    },
+    "Mya truncata": {
+        "clean_name": "Mya truncata",
+        "aphia_id": 140431
+    },
+    "Caprellidae": {
+        "clean_name": "Caprellidae",
+        "aphia_id": 101361
+    },
+    "Bathyporeia sarsi": {
+        "clean_name": "Bathyporeia sarsi",
+        "aphia_id": 103073
+    },
+    "Monoculodes cf carinatus": {
+        "clean_name": "Kroyera carinata",
+        "aphia_id": 102882
+    },
+    "Echinocyamus pusillus": {
+        "clean_name": "Echinocyamus pusillus",
+        "aphia_id": 124273
+    },
+    "Spionidae": {
+        "clean_name": "Spionidae",
+        "aphia_id": 913
+    },
+    "Syllidae": {
+        "clean_name": "Syllidae",
+        "aphia_id": 948
+    },
+    "Chamela striatula": {
+        "clean_name": "Chamelea striatula",
+        "aphia_id": 141908
+    },
+    "Dexamine spinosa": {
+        "clean_name": "Dexamine spinosa",
+        "aphia_id": 102135
+    },
+    "Phyllodoce cf groenlandica": {
+        "clean_name": "Phyllodoce groenlandica",
+        "aphia_id": 334506
+    },
+    "Galathowenia occulata": {
+        "clean_name": "Galathowenia oculata",
+        "aphia_id": 146950
+    },
+    "Nassarius nitidus": {
+        "clean_name": "Tritia nitida",
+        "aphia_id": 140509
+    },
+    "Mytilus": {
+        "clean_name": "Mytilus",
+        "aphia_id": 138228
+    },
+    "Leptasterias cf muelleri": {
+        "clean_name": "Leptasterias (Leptasterias) muelleri",
+        "aphia_id": 379749
+    },
+    "Tellimya ferruginosa": {
+        "clean_name": "Tellimya ferruginosa",
+        "aphia_id": 146952
+    },
+    "Brissopsis lyrifera": {
+        "clean_name": "Brissopsis lyrifera",
+        "aphia_id": 124373
+    },
+    "Gaoniada maculata": {
+        "clean_name": "Goniada maculata",
+        "aphia_id": 130140
+    },
+    "Tellimya cf ferruginosa": {
+        "clean_name": "Tellimya ferruginosa",
+        "aphia_id": 146952
+    },
+    "Taurulus bubalis": {
+        "clean_name": "Taurulus bubalis",
+        "aphia_id": 127204
+    },
+    "Merlangius merlangus": {
+        "clean_name": "Merlangius merlangus",
+        "aphia_id": 126438
+    },
+    "Pollachius pollachius": {
+        "clean_name": "Pollachius pollachius",
+        "aphia_id": 126440
+    },
+    "Cancer pagurus": {
+        "clean_name": "Cancer pagurus",
+        "aphia_id": 107276
+    },
+    "Gadus morhua": {
+        "clean_name": "Gadus morhua",
+        "aphia_id": 126436
+    },
+    "Acantholabrus palloni": {
+        "clean_name": "Acantholabrus palloni",
+        "aphia_id": 126957
+    },
+    "Ctenolabrus rupestris": {
+        "clean_name": "Ctenolabrus rupestris",
+        "aphia_id": 126964
+    },
+    "Heterocapsa": {
+        "clean_name": "Heterocapsa",
+        "aphia_id": 109540
+    },
+    "Scrippsiella": {
+        "clean_name": "Scrippsiella",
+        "aphia_id": 109545
+    },
+    "Peridinium": {
+        "clean_name": "Peridinium",
+        "aphia_id": 109549
+    },
+    "Protoperidinium": {
+        "clean_name": "Protoperidinium",
+        "aphia_id": 109553
+    },
+    "Dinophysis acuminata": {
+        "clean_name": "Dinophysis acuminata",
+        "aphia_id": 109603
+    },
+    "Alexandrium pseudogonyaulax": {
+        "clean_name": "Alexandrium pseudogonyaulax",
+        "aphia_id": 109713
+    },
+    "Katodinium glaucum": {
+        "clean_name": "Lebouridinium glaucum",
+        "aphia_id": 109885
+    },
+    "Polykrikos schwartzii": {
+        "clean_name": "Polykrikos schwartzii",
+        "aphia_id": 109901
+    },
+    "Ceratium furca": {
+        "clean_name": "Tripos furca",
+        "aphia_id": 109950
+    },
+    "Ceratium fusus": {
+        "clean_name": "Tripos fusus",
+        "aphia_id": 109951
+    },
+    "Ceratium lineatum": {
+        "clean_name": "Tripos lineatus",
+        "aphia_id": 109963
+    },
+    "Ceratium tripos": {
+        "clean_name": "Tripos muelleri",
+        "aphia_id": 109982
+    },
+    "Protoperidinium granii": {
+        "clean_name": "Protoperidinium granii",
+        "aphia_id": 110223
+    },
+    "Protoperidinium pellucidum": {
+        "clean_name": "Protoperidinium pellucidum",
+        "aphia_id": 110245
+    },
+    "Prorocentrum micans": {
+        "clean_name": "Prorocentrum micans",
+        "aphia_id": 110303
+    },
+    "Ebria tripartita": {
+        "clean_name": "Ebria tripartita",
+        "aphia_id": 118051
+    },
+    "Gyrosigma": {
+        "clean_name": "Gyrosigma",
+        "aphia_id": 149033
+    },
+    "Leptocylindrus minimus": {
+        "clean_name": "Leptocylindrus minimus",
+        "aphia_id": 149039
+    },
+    "Chaetoceros socialis": {
+        "clean_name": "Chaetoceros socialis",
+        "aphia_id": 149123
+    },
+    "Guinardia flaccida": {
+        "clean_name": "Rhizosolenia flaccida",
+        "aphia_id": 149132
+    },
+    "Centrolabrus exoletus": {
+        "clean_name": "Centrolabrus exoletus",
+        "aphia_id": 126961
+    },
+    "Nitzschia longissima": {
+        "clean_name": "Nitzschia longissima",
+        "aphia_id": 149150
+    },
+    "Pseudo-nitzschia": {
+        "clean_name": "Pseudo-nitzschia",
+        "aphia_id": 149151
+    },
+    "Proboscia alata": {
+        "clean_name": "Proboscia alata",
+        "aphia_id": 149168
+    },
+    "Chaetoceros affinis": {
+        "clean_name": "Chaetoceros affinis",
+        "aphia_id": 149241
+    },
+    "Dactyliosolen fragilissimus": {
+        "clean_name": "Rhizosolenia fragilissima f. fragilissima",
+        "aphia_id": 149310
+    },
+    "Chaetoceros tenuissimus": {
+        "clean_name": "Chaetoceros tenuissimus",
+        "aphia_id": 156623
+    },
+    "Dinobryon": {
+        "clean_name": "Dinobryon",
+        "aphia_id": 157240
+    },
+    "Chaetoceros minimus": {
+        "clean_name": "Rhizosolenia minima",
+        "aphia_id": 163089
+    },
+    "Mesodinium rubrum": {
+        "clean_name": "Mesodinium rubrum",
+        "aphia_id": 232069
+    },
+    "Lingulodinium polyedrum": {
+        "clean_name": "Lingulaulax polyedra",
+        "aphia_id": 1778370
+    },
+    "Leptocylindrus danicus": {
+        "clean_name": "Leptocylindrus danicus",
+        "aphia_id": 149106
+    },
+    "Unicell": {
+        "clean_name": "Unciola",
+        "aphia_id": 101474
+    },
+    "Peridiniales": {
+        "clean_name": "Peridiniales",
+        "aphia_id": 109394
+    },
+    "Alexandrium": {
+        "clean_name": "Alexandrium",
+        "aphia_id": 109470
+    },
+    "Gonyaulax": {
+        "clean_name": "Gonyaulax",
+        "aphia_id": 109519
+    },
+    "Amphidinium sphenoides": {
+        "clean_name": "Amphidinium sphenoides",
+        "aphia_id": 109754
+    },
+    "Gyrodinium flagellare": {
+        "clean_name": "Gyrodinium flagellare",
+        "aphia_id": 109854
+    },
+    "Gyrodinium spirale": {
+        "clean_name": "Gyrodinium spirale",
+        "aphia_id": 109876
+    },
+    "Ciliophora": {
+        "clean_name": "Ciliophora",
+        "aphia_id": 11
+    },
+    "Protoperidinium crassipes": {
+        "clean_name": "Protoperidinium crassipes",
+        "aphia_id": 110214
+    },
+    "Dictyocha fibula": {
+        "clean_name": "Dictyocha fibula",
+        "aphia_id": 157463
+    },
+    "Thalassiosira rotula": {
+        "clean_name": "Thalassiosira gravida",
+        "aphia_id": 148942
+    },
+    "Chaetoceros curvisetus": {
+        "clean_name": "Chaetoceros curvisetus",
+        "aphia_id": 149221
+    },
+    "Chaetoceros danicus": {
+        "clean_name": "Chaetoceros danicus",
+        "aphia_id": 149120
+    },
+    "Chaetoceros debilis": {
+        "clean_name": "Chaetoceros debilis",
+        "aphia_id": 149219
+    },
+    "Chaetoceros": {
+        "clean_name": "Chaetoceros",
+        "aphia_id": 148985
+    },
+    "Cerataulina pelagica": {
+        "clean_name": "Cerataulina pelagica",
+        "aphia_id": 149619
+    },
+    "Eucampia zodiacus": {
+        "clean_name": "Eucampia zodiacus",
+        "aphia_id": 149131
+    },
+    "Guinardia delicatula": {
+        "clean_name": "Rhizosolenia delicatula",
+        "aphia_id": 149112
+    },
+    "Proboscia indica": {
+        "clean_name": "Rhizosolenia indica",
+        "aphia_id": 345513
+    },
+    "Pseudosolenia calcar-avis": {
+        "clean_name": "Pseudosolenia calcar-avis",
+        "aphia_id": 163344
+    },
+    "Rhizosolenia hebetata f. semispina": {
+        "clean_name": "Rhizosolenia semispina",
+        "aphia_id": 149071
+    },
+    "Rhizosolenia pungens": {
+        "clean_name": "Sundstroemia pungens",
+        "aphia_id": 149117
+    },
+    "Ditylum brightwellii": {
+        "clean_name": "Ditylum brightwellii",
+        "aphia_id": 149023
+    },
+    "Navicula": {
+        "clean_name": "Navicula",
+        "aphia_id": 149142
+    },
+    "Pleurosigma": {
+        "clean_name": "Pleurosigma",
+        "aphia_id": 149181
+    },
+    "Thalassionema nitzschioides": {
+        "clean_name": "Thalassionema nitzschioides",
+        "aphia_id": 149093
+    },
+    "Asterionellopsis glacialis": {
+        "clean_name": "Asterionella glacialis",
+        "aphia_id": 149139
+    },
+    "Cryptomonas": {
+        "clean_name": "Cryptomonas",
+        "aphia_id": 106282
+    },
+    "Dinophysis norvegica": {
+        "clean_name": "Dinophysis norvegica",
+        "aphia_id": 109637
+    },
+    "Protoperidinium pallidum": {
+        "clean_name": "Protoperidinium pallidum",
+        "aphia_id": 110244
+    },
+    "Ceratium macroceros": {
+        "clean_name": "Tripos macroceros",
+        "aphia_id": 109967
+    },
+    "Dictyocha speculum": {
+        "clean_name": "Octactis speculum",
+        "aphia_id": 157260
+    },
+    "Paralia sulcata": {
+        "clean_name": "Paralia sulcata",
+        "aphia_id": 149055
+    },
+    "Pseudo-nitzschia seriata f. seriata": {
+        "clean_name": "Pseudo-nitzschia seriata f. seriata",
+        "aphia_id": 175749
+    },
+    "Gymnodinium": {
+        "clean_name": "Gymnodinium",
+        "aphia_id": 109475
+    },
+    "Prorocentrum redfieldii": {
+        "clean_name": "Prorocentrum redfieldii",
+        "aphia_id": 110310
+    },
+    "Tintinnopsis": {
+        "clean_name": "Tintinnopsis",
+        "aphia_id": 163780
+    },
+    "Protoperidinium brevipes": {
+        "clean_name": "Protoperidinium brevipes",
+        "aphia_id": 110210
+    },
+    "Protoperidinium claudicans": {
+        "clean_name": "Protoperidinium claudicans",
+        "aphia_id": 163862
+    },
+    "Protoperidinium divergens": {
+        "clean_name": "Protoperidinium divergens",
+        "aphia_id": 110219
+    },
+    "Ceratium horridum": {
+        "clean_name": "Tripos horridus",
+        "aphia_id": 109956
+    },
+    "Rhizosolenia setigera": {
+        "clean_name": "Sundstroemia setigera",
+        "aphia_id": 149115
+    },
+    "Prorocentrum lima": {
+        "clean_name": "Prorocentrum lima",
+        "aphia_id": 110301
+    },
+    "Diplopsalis": {
+        "clean_name": "Diplopsalis",
+        "aphia_id": 109515
+    },
+    "Protoperidinium conicum": {
+        "clean_name": "Protoperidinium conicum",
+        "aphia_id": 110213
+    },
+    "Anabaena": {
+        "clean_name": "Anabaena",
+        "aphia_id": 146585
+    },
+    "Nodularia spumigena": {
+        "clean_name": "Nodularia spumigena",
+        "aphia_id": 160566
+    },
+    "Striatella unipunctata": {
+        "clean_name": "Fragilaria unipunctata",
+        "aphia_id": 149177
+    },
+    "Dinophysis rotundata": {
+        "clean_name": "Phalacroma rotundatum",
+        "aphia_id": 162793
+    },
+    "Prymnesiales": {
+        "clean_name": "Prymnesiales",
+        "aphia_id": 115061
+    },
+    "Thalassiosira anguste-lineata": {
+        "clean_name": "Coscinodiscus angustelineatus",
+        "aphia_id": 148914
+    },
+    "Licmophora": {
+        "clean_name": "Licmophora",
+        "aphia_id": 149342
+    },
+    "Dinobryon faculiferum": {
+        "clean_name": "Dinobryon faculiferum",
+        "aphia_id": 160553
+    },
+    "Pseudopedinella pyriformis": {
+        "clean_name": "Pseudopedinella pyriformis",
+        "aphia_id": 160600
+    },
+    "Chaetoceros throndsenii var. throndsenii": {
+        "clean_name": "Chaetoceros throndsenii var. throndsenii",
+        "aphia_id": 163150
+    },
+    "Karenia mikimotoi": {
+        "clean_name": "Karenia mikimotoi",
+        "aphia_id": 233024
+    },
+    "Eutreptiella braarudii": {
+        "clean_name": "Eutreptiella braarudii",
+        "aphia_id": 248121
+    },
+    "Dinophysis acuta": {
+        "clean_name": "Dinophysis acuta",
+        "aphia_id": 109604
+    },
+    "Telonema subtile": {
+        "clean_name": "Telonema subtile",
+        "aphia_id": 118075
+    },
+    "Apedinella radians": {
+        "clean_name": "Apedinella radians",
+        "aphia_id": 248097
+    },
+    "Chaetoceros contortus": {
+        "clean_name": "Chaetoceros contortus",
+        "aphia_id": 149623
+    },
+    "Chaetoceros decipiens": {
+        "clean_name": "Chaetoceros decipiens",
+        "aphia_id": 149126
+    },
+    "Chaetoceros laciniosus": {
+        "clean_name": "Chaetoceros laciniosus",
+        "aphia_id": 149228
+    },
+    "Leucocryptos marina": {
+        "clean_name": "Leucocryptos marina",
+        "aphia_id": 119077
+    },
+    "Plagioselmis prolonga": {
+        "clean_name": "Plagioselmis prolonga",
+        "aphia_id": 106303
+    },
+    "Teleaulax": {
+        "clean_name": "Teleaulax",
+        "aphia_id": 106285
+    },
+    "Chlorodendrales": {
+        "clean_name": "Chlorodendrales",
+        "aphia_id": 17666
+    },
+    "Katablepharis remigera": {
+        "clean_name": "Katablepharis remigera",
+        "aphia_id": 627117
+    },
+    "Laboea strobila": {
+        "clean_name": "Laboea strobila",
+        "aphia_id": 101264
+    },
+    "Ceratium longipes": {
+        "clean_name": "Tripos longipes",
+        "aphia_id": 109964
+    },
+    "Bacteriastrum hyalinum": {
+        "clean_name": "Bacteriastrum hyalinum",
+        "aphia_id": 149119
+    },
+    "Chaetoceros densus": {
+        "clean_name": "Chaetoceros densus",
+        "aphia_id": 149121
+    },
+    "Coscinodiscus radiatus": {
+        "clean_name": "Coscinodiscus radiatus",
+        "aphia_id": 149158
+    },
+    "Noctiluca scintillans": {
+        "clean_name": "Noctiluca scintillans",
+        "aphia_id": 109921
+    },
+    "Azadinium": {
+        "clean_name": "Azadinium",
+        "aphia_id": 391508
+    },
+    "Gyrodinium": {
+        "clean_name": "Gyrodinium",
+        "aphia_id": 109476
+    },
+    "Eutreptiella gymnastica": {
+        "clean_name": "Eutreptiella gymnastica",
+        "aphia_id": 110652
+    },
+    "Protoperidinium depressum": {
+        "clean_name": "Protoperidinium depressum",
+        "aphia_id": 110217
+    },
+    "Nodularia baltica": {
+        "clean_name": "Nodularia baltica",
+        "aphia_id": 657648
+    },
+    "Ulva / Enteromorpha": {
+        "clean_name": "Ulva / Enteromorpha",
+        "aphia_id": 144296
+    },
+    "Petalonia fascia": {
+        "clean_name": "Petalonia fascia",
+        "aphia_id": 145863
+    },
+    "Appendicularia": {
+        "clean_name": "Appendicularia",
+        "aphia_id": 146421
+    },
+    "Oikopleura": {
+        "clean_name": "Oikopleura",
+        "aphia_id": 103367
+    },
+    "Acartia": {
+        "clean_name": "Acartia",
+        "aphia_id": 104108
+    },
+    "Centropages": {
+        "clean_name": "Centropages",
+        "aphia_id": 104159
+    },
+    "Paracalanus": {
+        "clean_name": "Paracalanus",
+        "aphia_id": 104196
+    },
+    "Acartia clausi": {
+        "clean_name": "Acartia (Acartiura) clausii",
+        "aphia_id": 104251
+    },
+    "Bivalvia": {
+        "clean_name": "Bivalvia",
+        "aphia_id": 105
+    },
+    "Evadne": {
+        "clean_name": "Evadne",
+        "aphia_id": 106267
+    },
+    "Podon": {
+        "clean_name": "Podon",
+        "aphia_id": 106269
+    },
+    "Penilia avirostris": {
+        "clean_name": "Penilia avirostris",
+        "aphia_id": 106272
+    },
+    "Oithona": {
+        "clean_name": "Oithona",
+        "aphia_id": 106485
+    },
+    "Cladocera": {
+        "clean_name": "Diplostraca",
+        "aphia_id": 1076
+    },
+    "Pseudanabaena": {
+        "clean_name": "Pseudanabaena",
+        "aphia_id": 177588
+    },
+    "Quadricoccus euryhalinicus": {
+        "clean_name": "Quadricoccus euryhalinicus",
+        "aphia_id": 613622
+    },
+    "Dinobryon balticum": {
+        "clean_name": "Dinobryon balticum",
+        "aphia_id": 160552
+    },
+    "Amphidinium": {
+        "clean_name": "Amphidinium",
+        "aphia_id": 109473
+    },
+    "Protoceratium reticulatum": {
+        "clean_name": "Protoceratium reticulatum",
+        "aphia_id": 110321
+    },
+    "Candacia": {
+        "clean_name": "Candacia",
+        "aphia_id": 104157
+    },
+    "Calanus finmarchicus": {
+        "clean_name": "Calanus finmarchicus",
+        "aphia_id": 104464
+    },
+    "Calanus": {
+        "clean_name": "Calanus",
+        "aphia_id": 104152
+    },
+    "Centropages typicus": {
+        "clean_name": "Centropages typicus",
+        "aphia_id": 104499
+    },
+    "Corycaeidae": {
+        "clean_name": "Corycaeidae",
+        "aphia_id": 128569
+    },
+    "Oncaea": {
+        "clean_name": "Oncaea",
+        "aphia_id": 128690
+    },
+    "Pseudocalanus": {
+        "clean_name": "Pseudocalanus",
+        "aphia_id": 104165
+    },
+    "Temora longicornis": {
+        "clean_name": "Temora longicornis",
+        "aphia_id": 104878
+    },
+    "Chaetognatha": {
+        "clean_name": "Chaetognatha",
+        "aphia_id": 2081
+    },
+    "Ctenophora": {
+        "clean_name": "Ctenophora",
+        "aphia_id": 1248
+    },
+    "Echinodermata": {
+        "clean_name": "Echinodermata",
+        "aphia_id": 1806
+    },
+    "Rotifera": {
+        "clean_name": "Rotifera",
+        "aphia_id": 14260
+    },
+    "Thaliacea": {
+        "clean_name": "Thaliacea",
+        "aphia_id": 22626
+    },
+    "Thecosomata": {
+        "clean_name": "Thecosomata",
+        "aphia_id": 13703
+    },
+    "Pleurobrachia pileus": {
+        "clean_name": "Pleurobrachia pileus",
+        "aphia_id": 106386
+    },
+    "Cyclopoida": {
+        "clean_name": "Cyclopoida",
+        "aphia_id": 1101
+    },
+    "Microsetella": {
+        "clean_name": "Microsetella",
+        "aphia_id": 115341
+    },
+    "Doliolidae": {
+        "clean_name": "Doliolidae",
+        "aphia_id": 137215
+    },
+    "Sagitta": {
+        "clean_name": "Sagitta",
+        "aphia_id": 105410
+    },
+    "Siphonophora": {
+        "clean_name": "Siphonophorae",
+        "aphia_id": 254409
+    },
+    "Harpacticoida": {
+        "clean_name": "Harpacticoida",
+        "aphia_id": 1102
+    },
+    "Anomura": {
+        "clean_name": "Anomura",
+        "aphia_id": 106671
+    },
+    "Brachyura": {
+        "clean_name": "Brachyura",
+        "aphia_id": 106673
+    },
+    "Tintinida": {
+        "clean_name": "Tintinnina",
+        "aphia_id": 425497
+    },
+    "Poecilostomatoida": {
+        "clean_name": "Ergasilida",
+        "aphia_id": 1103
+    },
+    "Cirripedia": {
+        "clean_name": "Cirripedia",
+        "aphia_id": 1082
+    },
+    "Cnidaria": {
+        "clean_name": "Cnidaria",
+        "aphia_id": 1267
+    },
+    "Oncaeidae": {
+        "clean_name": "Oncaeidae",
+        "aphia_id": 128586
+    },
+    "Isias": {
+        "clean_name": "Isias",
+        "aphia_id": 104160
+    },
+    "Centropages hamatus": {
+        "clean_name": "Centropages hamatus",
+        "aphia_id": 104496
+    },
+    "Galatheidae": {
+        "clean_name": "Galatheidae",
+        "aphia_id": 106733
+    },
+    "Melinne albicincta": {
+        "clean_name": "Melinna albicincta",
+        "aphia_id": 129802
+    },
+    "Pontellidae": {
+        "clean_name": "Pontellidae",
+        "aphia_id": 104097
+    },
+    "Isopoda": {
+        "clean_name": "Isopoda",
+        "aphia_id": 1131
+    },
+    "Euphausiacea": {
+        "clean_name": "Euphausiacea",
+        "aphia_id": 1128
+    },
+    "Caridea": {
+        "clean_name": "Caridea",
+        "aphia_id": 106674
+    },
+    "Phoronida": {
+        "clean_name": "Phoronida",
+        "aphia_id": 1789
+    },
+    "Monstrilla": {
+        "clean_name": "Monstrilla",
+        "aphia_id": 119780
+    },
+    "Bosmina": {
+        "clean_name": "Bosmina",
+        "aphia_id": 106265
+    },
+    "Platyhelminthes": {
+        "clean_name": "Platyhelminthes",
+        "aphia_id": 793
+    },
+    "Lepidonotus squamatus": {
+        "clean_name": "Lepidonotus squamatus",
+        "aphia_id": 130801
+    },
+    "Syllis armillaris": {
+        "clean_name": "Syllis armillaris",
+        "aphia_id": 131415
+    },
+    "Nassarius reticulatus": {
+        "clean_name": "Tritia reticulata",
+        "aphia_id": 140513
+    },
+    "Chamelea striatula": {
+        "clean_name": "Chamelea striatula",
+        "aphia_id": 141908
+    },
+    "Ophiura": {
+        "clean_name": "Ophiura",
+        "aphia_id": 123574
+    },
+    "Isias clavipes": {
+        "clean_name": "Isias clavipes",
+        "aphia_id": 104501
+    },
+    "Decapoda": {
+        "clean_name": "Decapoda",
+        "aphia_id": 1130
+    },
+    "Isias claviceps": {
+        "clean_name": "Isias clavipes",
+        "aphia_id": 104501
+    },
+    "Fucus vesiculosis": {
+        "clean_name": "Fucus vesiculosus",
+        "aphia_id": 145548
+    },
+    "Crassostrea gigas": {
+        "clean_name": "Magallana gigas",
+        "aphia_id": 140656
+    },
+    "Enteromorpha": {
+        "clean_name": "Ulva",
+        "aphia_id": 144294
+    },
+    "Diplocirrus hirsutus": {
+        "clean_name": "Saphobranchia hirsuta",
+        "aphia_id": 130101
+    },
+    "Thyasira": {
+        "clean_name": "Thyasira",
+        "aphia_id": 138552
+    },
+    "Chordaria flagelliformis": {
+        "clean_name": "Chordaria flagelliformis",
+        "aphia_id": 144910
+    },
+    "Caprella linearis": {
+        "clean_name": "Caprella linearis",
+        "aphia_id": 101839
+    },
+    "Phaeophycae": {
+        "clean_name": "Phaeophyceae",
+        "aphia_id": 830
+    },
+    "Heterosiphonia japonica": {
+        "clean_name": "Dasysiphonia japonica",
+        "aphia_id": 232226
+    },
+    "Obelia cf longissima": {
+        "clean_name": "Obelia longissima",
+        "aphia_id": 117389
+    },
+    "Pomatoceros triqueter": {
+        "clean_name": "Spirobranchus triqueter",
+        "aphia_id": 131027
+    },
+    "Brogniartella byssoides": {
+        "clean_name": "Vertebrata byssoides",
+        "aphia_id": 144792
+    },
+    "Polysiphonia fibrilosa": {
+        "clean_name": "Leptosiphonia fibrillosa",
+        "aphia_id": 144634
+    },
+    "Cystoclonium purpureum": {
+        "clean_name": "Cystoclonium purpureum",
+        "aphia_id": 145615
+    },
+    "Chaetomorpha": {
+        "clean_name": "Chaetomorpha",
+        "aphia_id": 143995
+    },
+    "Osmundea truncata": {
+        "clean_name": "Osmundea truncata",
+        "aphia_id": 156279
+    },
+    "Ceramium virgatum": {
+        "clean_name": "Ceramium virgatum",
+        "aphia_id": 178915
+    },
+    "Ascidiella aspersa": {
+        "clean_name": "Ascidiella aspersa",
+        "aphia_id": 103718
+    },
+    "Pododesmus patelliformis": {
+        "clean_name": "Pododesmus patelliformis",
+        "aphia_id": 138751
+    },
+    "Sagartiogeton": {
+        "clean_name": "Sagartiogeton",
+        "aphia_id": 100777
+    },
+    "Botryllus leachii": {
+        "clean_name": "Botrylloides leachii",
+        "aphia_id": 252314
+    },
+    "Ascidia virginea": {
+        "clean_name": "Ascidia virginea",
+        "aphia_id": 103717
+    },
+    "Heterosiphonica japonica": {
+        "clean_name": "Dasysiphonia japonica",
+        "aphia_id": 232226
+    },
+    "Sagartiogeton laceratus": {
+        "clean_name": "Sagartia lacerata",
+        "aphia_id": 100999
+    },
+    "Sphacellaria": {
+        "clean_name": "Sphacelaria",
+        "aphia_id": 144272
+    },
+    "Membranipora membranacea": {
+        "clean_name": "Membranipora membranacea",
+        "aphia_id": 111411
+    },
+    "Balanus improvisus": {
+        "clean_name": "Amphibalanus improvisus",
+        "aphia_id": 106218
+    },
+    "Leucosolenia botryoides": {
+        "clean_name": "Leucosolenia botryoides",
+        "aphia_id": 132216
+    },
+    "Prostheceraeus vittatus": {
+        "clean_name": "Prostheceraeus vittatus",
+        "aphia_id": 142820
+    },
+    "Metridium dianthus": {
+        "clean_name": "Metridium dianthus",
+        "aphia_id": 158251
+    },
+    "Sagartia": {
+        "clean_name": "Sagartia",
+        "aphia_id": 100776
+    },
+    "Macropodia rostrata": {
+        "clean_name": "Macropodia rostrata",
+        "aphia_id": 107345
+    },
+    "Athanas nitescens": {
+        "clean_name": "Athanas nitescens",
+        "aphia_id": 107486
+    },
+    "Botryllus schlosseri": {
+        "clean_name": "Botryllus schlosseri",
+        "aphia_id": 103862
+    },
+    "Botrylloides leachii": {
+        "clean_name": "Botrylloides leachii",
+        "aphia_id": 250081
+    },
+    "Asterias rubens": {
+        "clean_name": "Asterias rubens",
+        "aphia_id": 123776
+    },
+    "Myrianida": {
+        "clean_name": "Myrianida",
+        "aphia_id": 129659
+    },
+    "Nymphon brevirostre": {
+        "clean_name": "Nymphon brevirostre",
+        "aphia_id": 150520
+    },
+    "Apherusa bispinosa": {
+        "clean_name": "Apherusa bispinosa",
+        "aphia_id": 102160
+    },
+    "Calliopius laeviusculus": {
+        "clean_name": "Calliopius laeviusculus",
+        "aphia_id": 102178
+    },
+    "Rissoa parva": {
+        "clean_name": "Rissoa parva",
+        "aphia_id": 141365
+    },
+    "Zostera marina": {
+        "clean_name": "Zostera marina",
+        "aphia_id": 495077
+    },
+    "Chara": {
+        "clean_name": "Chara",
+        "aphia_id": 394626
+    },
+    "Polysiphonia fucoides": {
+        "clean_name": "Vertebrata fucoides",
+        "aphia_id": 144639
+    },
+    "Ulva intestinalis": {
+        "clean_name": "Ulva intestinalis",
+        "aphia_id": 234471
+    },
+    "Ahnfeltia plicata": {
+        "clean_name": "Ahnfeltia plicata",
+        "aphia_id": 144422
+    },
+    "Ulva cf lactuca": {
+        "clean_name": "Ulva lactuca",
+        "aphia_id": 145984
+    },
+    "Nerophis ophidion": {
+        "clean_name": "Nerophis ophidion",
+        "aphia_id": 127385
+    },
+    "Gamamrus zaddachi": {
+        "clean_name": "Gammarus zaddachi",
+        "aphia_id": 102299
+    },
+    "Eubranchus exiguus": {
+        "clean_name": "Nudibranchus exiguus",
+        "aphia_id": 139765
+    },
+    "Dictysiphon foeniculaceus": {
+        "clean_name": "Dictyosiphon foeniculaceus",
+        "aphia_id": 145322
+    },
+    "Rivularia": {
+        "clean_name": "Rivularia",
+        "aphia_id": 146623
+    },
+    "Viviparus viviparus": {
+        "clean_name": "Viviparus viviparus",
+        "aphia_id": 154008
+    },
+    "Prostoma obscurum": {
+        "clean_name": "Cyanophthalma obscura",
+        "aphia_id": 176304
+    },
+    "Theodoxus fluviatilis": {
+        "clean_name": "Theodoxus fluviatilis",
+        "aphia_id": 153558
+    },
+    "Ephydatia fluviatilis": {
+        "clean_name": "Ephydatia fluviatilis",
+        "aphia_id": 167144
+    },
+    "Hydropunctaria maura": {
+        "clean_name": "Hydropunctaria maura",
+        "aphia_id": 1609738
+    },
+    "Bithynia tentaculata": {
+        "clean_name": "Bithynia tentaculata",
+        "aphia_id": 182699
+    },
+    "Radix balthica": {
+        "clean_name": "Ampullaceana balthica",
+        "aphia_id": 248264
+    },
+    "Craspedophyceae": {
+        "clean_name": "Choanoflagellatea",
+        "aphia_id": 153495
+    },
+    "Coelenterata": {
+        "clean_name": "Coelenterata",
+        "aphia_id": 152230
+    }
+}
