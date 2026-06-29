@@ -33,7 +33,7 @@
 └── knowledge_base.json     # Local cache registry containing resolved taxonomic records
 
 ---
-
+```
 ## Quick Start
 
 ### 1. Prerequisites
